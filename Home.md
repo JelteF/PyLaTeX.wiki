@@ -1,3 +1,3 @@
 # More examples on PyLaTeX
 
-### Simple Letterhead document example
+- [x] [Simple letterhead example](https://github.com/JelteF/PyLaTeX/wiki/Simple-Letterhead-example) 
