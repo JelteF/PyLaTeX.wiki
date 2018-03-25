@@ -45,7 +45,7 @@ The example is the modified version of code available at https://jeltef.github.i
     {
         "createdOn": "13 Mar 2018, Tue",
         "aim": "To create a simple letterhead document",
-        "codedBy": "Rishikesh Agrawani"
+        "modifiedBy": "Rishikesh Agrawani"
     }
 """
 
