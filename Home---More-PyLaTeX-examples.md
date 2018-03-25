@@ -1,14 +1,14 @@
 # #1
 ***
 Download this image and save it with name **dell_logo.png**.
-
+![dell_logo.png](https://github.com/hygull/pylatex/blob/master/letterhead_example/dell_logo.png).
 # #2
 ***
 
 Copy and paste the below code in any empty python file and run it. You will get beautiful PDF document(as a letterhead).
 You may change and customize the code based on your need.
 
-![dell_logo.png](https://github.com/hygull/pylatex/blob/master/letterhead_example/dell_logo.png).
+
 
 ```python
 """
