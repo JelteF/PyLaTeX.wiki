@@ -87,7 +87,7 @@ def generate_unique():
                                  pos='c', align='r')) as title_wrapper:
             title_wrapper.append(LargeText(bold("Allexix India Pvt Ltd")))
             title_wrapper.append(LineBreak())
-            title_wrapper.append(MediumText(bold("C-250, Shantivihar")))
+            title_wrapper.append(MediumText(bold("C-250, Pachpedi Naka")))
             title_wrapper.append(LineBreak())
             # title_wrapper.append(TextColor("gray", MediumText(bold("Raipur, CG"))))
             title_wrapper.append(MediumText(bold("Raipur, CG")))
@@ -124,7 +124,7 @@ def generate_unique():
     with first_page.create(Foot("L")) as right_footer:
         with right_footer.create(MiniPage(width=NoEscape(r"0.49\textwidth"),
                                  pos='l', align='l')) as contact_wrapper:
-            contact_wrapper.append(MediumText(bold("Alok Kumar Sharma")))
+            contact_wrapper.append(MediumText(bold("Rishikesh Agrawani")))
             contact_wrapper.append(LineBreak())
             contact_wrapper.append(MediumText("contact@allexix.com"))
             contact_wrapper.append(LineBreak())
