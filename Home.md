@@ -1,1 +1,3 @@
-Welcome to the PyLaTeX wiki!
+# More examples on PyLaTeX
+
+### Simple Letterhead document example
