@@ -1,6 +1,7 @@
 # #1
 ***
 Download this image and save it with name **dell_logo.png**.
+
 ![dell_logo.png](https://github.com/hygull/pylatex/blob/master/letterhead_example/dell_logo.png).
 # #2
 ***
