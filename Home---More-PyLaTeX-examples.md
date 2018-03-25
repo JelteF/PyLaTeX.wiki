@@ -1,8 +1,8 @@
-#1
+# 1
 ***
 Download this image and save it with name **dell_logo.png**.
 
-#2
+# 2
 ***
 
 Copy and paste the below code in any empty python file and run it. You will get beautiful PDF document(as a letterhead).
