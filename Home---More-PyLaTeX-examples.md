@@ -9,7 +9,7 @@ Download this image and save it with name **dell_logo.png**.
 Copy and paste the below code in any empty python file and run it. You will get beautiful PDF document(as a letterhead).
 You may change and customize the code based on your need.
 
-
+The example is the modified version of code available at https://jeltef.github.io/PyLaTeX/current/examples/complex_report.html. So you will find most of lines commented.
 
 ```python
 """
